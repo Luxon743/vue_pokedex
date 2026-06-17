@@ -18,7 +18,7 @@ const pokedex = usePokedexStore();
                 <RouterLink to="/pokedex" class="hover:underline">Pokédex</RouterLink>
 
                 <span class="bg-white/20 px-3 py-1 rounded-full text-sm font-semibold">
-                    👀 {{ pokedex.seenCount }} / {{ pokedex.totalCount }}
+                    👀 {{ pokedex.seenCount }} descubiertos
                 </span>
             </div>
         </div>
